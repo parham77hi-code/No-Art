@@ -3,315 +3,186 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#050508">
-
-  <title>No Art | طراحی دیجیتال و گرافیک</title>
-
-  <meta name="description" content="طراح دیجیتال و گرافیک، متخصص در خلق هویت بصری، پوسترهای مفهومی و ترکیب‌های دیجیتال با تمرکز بر زیبایی‌شناسی مدرن و مینیمال.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="No Art | آرشیو طراحی">
-  <meta property="og:description" content="پوستر، هویت بصری، کاور آرت و فتومونتاژ؛ منتخب آثار No Art.">
-  <meta property="og:url" content="https://parham77hi-code.github.io/No-Art/">
-  <meta property="og:image" content="https://parham77hi-code.github.io/No-Art/images/photo_1796588529662.webp">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#090a10">
+  <meta name="description" content="پورتفولیوی No Art؛ آرشیو طراحی دیجیتال، پوستر، کاور و آثار گرافیکی.">
+  <title>No Art | آرشیو طراحی دیجیتال</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;900&amp;display=swap">
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;900&amp;display=swap">
 
   <style>
     :root {
       color-scheme: dark;
-      --base: #050508;
-      --ink: #f6f5fa;
-      --mute: #bcbcc9;
-      --lilac: #d5ceff;
-      --edge: #ffffff1a;
-      --spring: cubic-bezier(.2, 1.55, .35, 1);
+      --bg: #090a10;
+      --text: #f4f2fa;
+      --muted: #bcbacc;
+      --accent: #d6caff;
+      --line: #ffffff20;
     }
 
     * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
 
     body {
       margin: 0;
-      isolation: isolate;
-      background: var(--base);
-      color: var(--ink);
+      color: var(--text);
+      background: var(--bg);
       font: 400 1rem/1.85 Vazirmatn, Tahoma, sans-serif;
+      isolation: isolate;
     }
 
     body::before {
       content: "";
       position: fixed;
-      inset: -5%;
+      inset: 0;
       z-index: -1;
       pointer-events: none;
       background:
-        radial-gradient(ellipse at 14% 22%, #69569942, transparent 44%),
-        radial-gradient(ellipse at 85% 76%, #356c7a30, transparent 48%);
-      animation: ambient 18s ease-in-out infinite alternate;
-    }
-
-    @keyframes ambient {
-      to { transform: translate3d(2%, 2%, 0) scale(1.03); }
+        radial-gradient(ellipse at 15% 15%, #64518d44, transparent 49%),
+        radial-gradient(ellipse at 90% 75%, #326b7340, transparent 48%);
     }
 
     h1, h2, h3, p, figure { margin: 0; }
-
-    button, a {
-      font: inherit;
-      color: inherit;
-      touch-action: manipulation;
-    }
-
+    a, button { color: inherit; font: inherit; }
+    a { text-underline-offset: .3em; }
     button { cursor: pointer; }
-    a { text-underline-offset: 5px; }
-    [hidden] { display: none !important; }
-
-    :focus-visible {
-      outline: 3px solid var(--lilac);
-      outline-offset: 3px;
-    }
-
-    .shell {
-      width: min(1100px, 92%);
-      margin-inline: auto;
-    }
-
-    .row {
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .shell { width: min(1120px, 92%); margin-inline: auto; }
+    .row, .actions, .filters {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      justify-content: space-between;
-      gap: .8rem;
+      gap: .65rem;
     }
-
-    header, footer { padding-block: 1.5rem; }
-
-    .brand {
-      font: 750 1.5rem system-ui;
-      letter-spacing: -.06em;
-      text-decoration: none;
-    }
+    .row { justify-content: space-between; }
+    header, footer { padding-block: 1.3rem; }
+    footer, .muted { color: var(--muted); }
+    .brand { font: 750 1.45rem system-ui; letter-spacing: -.07em; text-decoration: none; }
 
     .glass {
-      border: 1px solid var(--edge);
-      border-radius: 26px;
-      background: rgba(255, 255, 255, .04);
-      -webkit-backdrop-filter: blur(24px) saturate(180%);
-      backdrop-filter: blur(24px) saturate(180%);
-      box-shadow: inset 0 1px 0 #ffffff0c;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: linear-gradient(145deg, #ffffff10, #ffffff05);
+      -webkit-backdrop-filter: blur(20px) saturate(150%);
+      backdrop-filter: blur(20px) saturate(150%);
+      box-shadow: inset 0 1px 0 #ffffff12;
     }
 
     .hero {
       position: relative;
-      overflow: hidden;
       isolation: isolate;
-      padding: clamp(26px, 7vw, 80px);
+      overflow: hidden;
+      padding: clamp(24px, 7vw, 78px);
     }
-
     .hero::after {
       content: "";
       position: absolute;
       z-index: -1;
-      left: -9%;
-      top: -45%;
-      width: 52%;
+      top: -40%;
+      left: -8%;
+      width: 48%;
       aspect-ratio: 1;
-      border-radius: 36%;
-      border: 1px solid #e0d9ff38;
-      background: linear-gradient(145deg, #ffffff24, transparent 46%, #a58fff1a);
-      transform: rotate(-33deg);
+      border: 1px solid #e0d9ff40;
+      border-radius: 34%;
+      background: linear-gradient(145deg, #ffffff22, transparent 52%, #a58fff25);
+      transform: rotate(-28deg);
     }
-
-    .label {
-      font: 650 .7rem/2 system-ui;
-      letter-spacing: .19em;
-      color: var(--lilac);
-    }
-
+    .label { font: 650 .72rem/2 system-ui; letter-spacing: .18em; color: var(--accent); }
     h1 {
-      font: 750 clamp(4.8rem, 13vw, 10rem)/1 system-ui;
-      letter-spacing: -.085em;
+      font: 800 clamp(4.3rem, 12vw, 9rem)/1.1 system-ui;
       text-align: right;
-      margin: .1em 0 .16em;
+      letter-spacing: -.08em;
+      margin: .08em 0 .18em;
     }
+    .hero p { max-width: 44em; color: var(--muted); }
+    main > section + section { margin-top: clamp(2rem, 6vw, 4rem); }
 
-    .hero p {
-      max-width: 42em;
-      color: var(--mute);
-    }
-
-    main > section + section {
-      margin-top: clamp(2rem, 6vw, 4rem);
-    }
-
-    .muted, footer { color: var(--mute); }
-
-    .pill, .filters button {
-      border: 1px solid var(--edge);
-      border-radius: 999px;
+    .pill {
+      display: inline-block;
       padding: .45em 1em;
+      border: 1px solid var(--line);
+      border-radius: 999px;
       background: #ffffff09;
       text-decoration: none;
     }
-
-    .filters {
-      position: relative;
-      isolation: isolate;
-      display: flex;
-      flex-wrap: wrap;
-      gap: .3rem;
-      margin: 1rem 0;
+    .pill[aria-pressed="true"], .primary {
+      color: #161422;
+      background: var(--accent);
     }
-
-    .filters button {
-      position: relative;
-      background: transparent;
-      color: var(--mute);
-    }
-
-    .filters button[aria-pressed="true"] { color: #15141d; }
-
-    .indicator {
-      position: absolute;
-      left: 0;
-      top: 0;
-      z-index: -1;
-      border-radius: 999px;
-      background: #eeeaf8;
-      transition: transform .35s var(--spring), width .3s, height .3s;
-      pointer-events: none;
-    }
+    .pill:disabled { opacity: .4; cursor: default; }
+    .filters { margin: 1rem 0; }
 
     .grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 1rem;
     }
-
     .card {
-      position: relative;
-      isolation: isolate;
-      overflow: hidden;
-      padding: .75rem;
-      transition: transform .38s var(--spring), border-color .25s;
+      min-width: 0;
+      padding: .7rem;
+      background:
+        radial-gradient(220px circle at var(--x, -300px) var(--y, -300px),
+                        #c4adff25, transparent),
+        linear-gradient(145deg, #ffffff0e, #ffffff05);
+      transition: transform .25s, border-color .25s;
     }
-
-    .card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      opacity: 0;
-      background: radial-gradient(
-        210px circle at var(--x, 50%) var(--y, 50%),
-        #d4caff35,
-        transparent
-      );
-      transition: opacity .2s;
-    }
-
     .frame {
-      position: relative;
       display: grid;
       place-items: center;
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4/3;
       overflow: hidden;
-      border-radius: 17px;
-      aspect-ratio: 4 / 3;
-      background: #111117;
+      padding: 0;
+      border: 0;
+      border-radius: 16px;
+      background: #111219;
       cursor: zoom-in;
     }
-
-    .frame img {
+    .frame img, .stage img {
       display: block;
       width: 100%;
       height: 100%;
       object-fit: contain;
-      transition: transform .45s ease;
     }
-
     .loading::after {
       content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(110deg, #181820 25%, #272732 48%, #181820 70%);
+      background: linear-gradient(110deg, #181922 25%, #272935 48%, #181922 70%);
       background-size: 220% 100%;
-      animation: shine 1.4s linear infinite;
+      animation: shine 1.5s linear infinite;
     }
+    @keyframes shine { to { background-position: 220% 0; } }
 
-    @keyframes shine {
-      to { background-position: 220% 0; }
-    }
-
-    figcaption { padding: .85rem .4rem .15rem; }
-    figcaption small { color: var(--lilac); }
-    h3 { font-size: 1.12rem; }
-
-    @media (hover: hover) and (pointer: fine) {
-      .card:hover {
-        will-change: transform;
-        transform: translate3d(0, -4px, 0);
-        border-color: #d4cdff55;
-      }
-
-      .card:hover::before { opacity: 1; }
-      .frame:hover img { transform: scale(1.035); }
-    }
-
+    figcaption { padding: .75rem .35rem .15rem; }
+    figcaption small { color: var(--accent); }
+    h3 { font-size: 1.1rem; }
     .contact { padding: clamp(20px, 4vw, 40px); }
-
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: .7rem;
-      margin-top: 1rem;
-    }
-
-    .toast {
-      position: fixed;
-      z-index: 4;
-      left: 50%;
-      top: max(14px, env(safe-area-inset-top));
-      margin: 0;
-      max-width: 94vw;
-      width: max-content;
-      pointer-events: none;
-      background: #25242df5;
-      opacity: 0;
-      transform: translate3d(-50%, -160%, 0);
-      transition: opacity .24s, transform .32s var(--spring);
-    }
-
-    .toast.on {
-      opacity: 1;
-      transform: translate3d(-50%, 0, 0);
-    }
+    .contact .actions { margin-top: .8rem; }
 
     dialog {
+      position: fixed;
       inset: 0;
       width: 100%;
+      max-width: none;
       height: 100%;
       height: 100dvh;
-      max-width: none;
       max-height: none;
       margin: 0;
-      padding: clamp(14px, 3vw, 34px);
-      background: #101018f5;
-      color: var(--ink);
-      border: 1px solid var(--edge);
+      padding: clamp(14px, 3vw, 32px);
+      color: var(--text);
+      background: #101119fa;
+      border: 0;
     }
-
-    dialog::backdrop { background: #050508e8; }
-
     dialog[open] {
       display: grid;
       grid-template-rows: auto minmax(0, 1fr) auto;
-      gap: 1rem;
+      gap: .8rem;
     }
-
+    dialog::backdrop { background: #090a10ed; }
     .stage {
       min-height: 0;
       position: relative;
@@ -319,95 +190,336 @@
       place-items: center;
       touch-action: pan-y pinch-zoom;
     }
+    .stage img { position: absolute; inset: 0; }
+    .info { max-height: 38dvh; overflow: auto; }
+    .info .primary { margin-top: .5rem; }
+    body.locked { overflow: hidden; }
 
-    .stage img {
-      position: absolute;
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
+    .toast {
+      position: fixed;
+      bottom: max(18px, env(safe-area-inset-bottom));
+      left: 50%;
+      transform: translateX(-50%);
+      width: max-content;
+      max-width: 92vw;
+      background: #292735;
+      pointer-events: none;
     }
+    .toast:empty { display: none; }
 
-    .info {
-      max-height: 38dvh;
-      overflow: auto;
+    @media (hover: hover) and (pointer: fine) {
+      .card:hover { transform: translateY(-3px); border-color: #d4cdff55; }
+      .pill:hover { border-color: #d4cdff77; }
     }
-
-    .order {
-      background: var(--lilac);
-      color: #16141c;
-    }
-
-    .locked { overflow: hidden; }
-
-    .pill:disabled {
-      opacity: .4;
-      cursor: default;
-    }
-
     @media (max-width: 650px) {
       .grid { grid-template-columns: 1fr; }
-      .filters button { padding: .4em .75em; }
-      .hero::after { top: -10%; }
+      .filters { gap: .4rem; }
+      .filters .pill { padding-inline: .7em; }
     }
-
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation: none !important;
-        transition: none !important;
-      }
-
-      .card:hover, .frame:hover img { transform: none; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .card:hover { transform: none; }
     }
   </style>
 </head>
 
 <body id="top">
   <header class="shell row">
-    <a class="brand" dir="ltr" href="#top">No Art</a>
+    <a class="brand" href="#top" dir="ltr">No Art</a>
     <a href="#contact">تماس برای همکاری ↙</a>
   </header>
 
   <main class="shell">
-    <section class="hero glass">
+    <section class="hero glass" aria-labelledby="brand-title">
       <span class="label" lang="en">DESIGN PORTFOLIO</span>
-      <h1 dir="ltr">No Art</h1>
+      <h1 id="brand-title" dir="ltr">No Art</h1>
       <p>طراح دیجیتال و گرافیک، متخصص در خلق هویت بصری، پوسترهای مفهومی و ترکیب‌های دیجیتال با تمرکز بر زیبایی‌شناسی مدرن و مینیمال.</p>
     </section>
 
     <section aria-labelledby="works">
       <span class="label" lang="en">SELECTED WORKS</span>
-
       <div class="row">
         <h2 id="works">آرشیو آثار</h2>
         <span id="count" class="muted" role="status"></span>
       </div>
-
-      <div class="filters" id="filters" role="group" aria-label="دسته‌بندی آثار">
-        <span id="indicator" class="indicator" aria-hidden="true"></span>
-      </div>
-
-      <div class="grid" id="gallery"></div>
-
-      <noscript>
-        برای مشاهدهٔ گالری، جاوااسکریپت مرورگر را فعال کنید.
-      </noscript>
+      <div id="filters" class="filters" role="group" aria-label="دسته‌بندی آثار"></div>
+      <div id="gallery" class="grid"></div>
+      <noscript>برای مشاهدهٔ گالری، جاوااسکریپت مرورگر را فعال کن.</noscript>
     </section>
 
-    <section class="glass contact" id="contact">
+    <section id="contact" class="glass contact">
       <span class="label" lang="en">CONTACT</span>
       <h2>برای همکاری در تماس باشید</h2>
-
-      <div class="links">
-        <button class="pill" id="copy" aria-label="کپی ایمیل">
-          کپی ایمیل · <bdi>parham77hi@gmail.com</bdi>
-        </button>
-        <a href="mailto:parham77hi@gmail.com">ارسال ایمیل</a>
+      <div class="actions">
+        <a class="pill" href="mailto:parham77hi@gmail.com">
+          <bdi id="email">parham77hi@gmail.com</bdi>
+        </a>
+        <button id="copy" class="pill" type="button">کپی ایمیل</button>
         <a class="pill" href="https://t.me/parham_j_sh">تلگرام ↗</a>
       </div>
     </section>
   </main>
 
   <footer class="shell row">
+    <span dir="ltr">No Art / Portfolio</span>
+    <a href="#top">بازگشت به بالا ↑</a>
+  </footer>
+
+  <p id="toast" class="pill toast" role="status"></p>
+
+  <dialog id="viewer" aria-labelledby="project-title">
+    <div class="row">
+      <button class="pill" id="close" type="button" autofocus>بستن ×</button>
+      <div class="actions">
+        <button class="pill" id="prev" type="button">قبلی</button>
+        <button class="pill" id="next" type="button">بعدی</button>
+      </div>
+    </div>
+
+    <div class="stage" id="stage">
+      <img id="full" alt="">
+      <span id="image-error" hidden>تصویر در دسترس نیست.</span>
+    </div>
+
+    <div class="info" aria-live="polite">
+      <small id="meta" class="muted"></small>
+      <h2 id="project-title"></h2>
+      <p id="description"></p>
+      <a id="order" class="pill primary" target="_blank" rel="noopener noreferrer">
+        سفارش مشابه در تلگرام ↗
+      </a>
+    </div>
+  </dialog>
+
+  <script>
+    // هر خطِ work یک پروژه می‌سازد. ترتیب ورودی‌ها:
+    // نام دقیق فایل داخل images، عنوان نمایشی، دسته، ابزار اختیاری، توضیح اختیاری.
+    // مسیر images/ خودکار اضافه می‌شود؛ داخل نام فایل دوباره آن را ننویس.
+    function work(file, title, category, tools = "", description = "") {
+      return { image: "images/" + file, title, category, tools, description };
+    }
+
+    const portfolioData = [
+      work("poster-bmw-m4.png", "پوستر BMW M4", "پوستر"),
+      work("background e36 android.png", "BMW E36 | پس‌زمینهٔ موبایل", "پس‌زمینه"),
+      work("background e36 windows.png", "BMW E36 | پس‌زمینهٔ دسکتاپ", "پس‌زمینه"),
+      work("bmw e46.png", "BMW E46", "خودرو"),
+      work("bmw m3 real.png", "BMW M3", "خودرو"),
+
+      // در نام واقعی این فایل، قبل از .png یک فاصله وجود دارد.
+      work("bmw m3 real 2 .png", "BMW M3 | نسخهٔ دوم", "خودرو"),
+
+      work("bmw.png", "BMW", "خودرو"),
+      work("bmw_goshi.png", "BMW | نسخهٔ موبایل", "خودرو"),
+      work("bmw_real.png", "BMW Real", "خودرو"),
+      work("toyota gt 86.png", "Toyota GT86", "خودرو"),
+      work("MOON-CRAFT.png", "Moon Craft", "گیمینگ"),
+      work("pick_craft.png", "Pick Craft", "گیمینگ"),
+      work("eyd-noroz-pick-craft.png", "نوروز | Pick Craft", "گیمینگ"),
+      work("crystal-pvp-montage.png", "Crystal PvP Montage", "گیمینگ"),
+      work("kaver-teddyy_accessoryy.png", "کاور Teddyy Accessoryy", "کاور"),
+      work("GG.png", "GG", "سایر آثار"),
+      work("milad tower.png", "برج میلاد", "سایر آثار"),
+      work("mr.png", "MR", "سایر آثار"),
+      work("mr 2.png", "MR ۲", "سایر آثار"),
+      work("mr 3.png", "MR ۳", "سایر آثار"),
+      work("mr4.png", "MR ۴", "سایر آثار"),
+      work("reza 1404.png", "رضا ۱۴۰۴", "سایر آثار"),
+      work("پگاه صورتی.png", "پگاه صورتی", "سایر آثار"),
+
+      // برای افزودن اثر، عکس را در images آپلود کن و خطی مثل زیر اضافه کن:
+      // work("my-poster.png", "عنوان اثر", "پوستر", "فتوشاپ", "توضیح واقعی اثر"),
+      // اگر نام دسته جدید باشد، دکمهٔ آن خودکار ساخته می‌شود.
+    ];
+
+    const $ = id => document.getElementById(id);
+    const digits = new Intl.NumberFormat("fa-IR");
+    const viewer = $("viewer");
+    const finePointer = matchMedia("(hover: hover) and (pointer: fine)");
+
+    let visible = [];
+    let current = 0;
+    let touch = null;
+    let toastTimer;
+
+    function make(tag, className, text) {
+      const el = document.createElement(tag);
+      if (className) el.className = className;
+      if (text !== undefined) el.textContent = text;
+      return el;
+    }
+
+    function createCard(project, index) {
+      const card = make("figure", "glass card");
+      const frame = make("button", "frame loading");
+      frame.type = "button";
+      frame.setAttribute("aria-label", "نمایش بزرگ «" + project.title + "»");
+      frame.setAttribute("aria-haspopup", "dialog");
+
+      const img = make("img");
+      img.alt = project.title;
+      img.loading = index < 2 ? "eager" : "lazy";
+      img.decoding = "async";
+
+      img.onload = () => frame.classList.remove("loading");
+      img.onerror = () => {
+        frame.classList.remove("loading");
+        frame.replaceChildren(make("span", "muted", "تصویر در دسترس نیست"));
+      };
+
+      frame.append(img);
+      img.src = project.image;
+
+      frame.onclick = () => {
+        if (typeof viewer.showModal !== "function") {
+          location.href = project.image;
+          return;
+        }
+        displayProject(index);
+        viewer.showModal();
+        document.body.classList.add("locked");
+      };
+
+      if (finePointer.matches) {
+        card.onpointermove = event => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty("--x", event.clientX - rect.left + "px");
+          card.style.setProperty("--y", event.clientY - rect.top + "px");
+        };
+        card.onpointerleave = () => {
+          card.style.removeProperty("--x");
+          card.style.removeProperty("--y");
+        };
+      }
+
+      const caption = make("figcaption");
+      caption.append(
+        make("small", "", [project.category, project.tools].filter(Boolean).join(" / ")),
+        make("h3", "", project.title)
+      );
+      card.append(frame, caption);
+      return card;
+    }
+
+    function selectCategory(category, selectedButton) {
+      visible = category === null
+        ? portfolioData
+        : portfolioData.filter(project => project.category === category);
+
+      for (const button of $("filters").children) {
+        button.setAttribute("aria-pressed", String(button === selectedButton));
+      }
+
+      $("gallery").replaceChildren(...visible.map(createCard));
+      $("count").textContent =
+        `${digits.format(visible.length)} اثر از ${digits.format(portfolioData.length)}`;
+    }
+
+    function buildFilters() {
+      const counts = new Map();
+      for (const project of portfolioData) {
+        counts.set(project.category, (counts.get(project.category) || 0) + 1);
+      }
+
+      for (const [category, count] of [[null, portfolioData.length], ...counts]) {
+        const label = `${category ?? "همه"} · ${digits.format(count)}`;
+        const button = make("button", "pill", label);
+        button.type = "button";
+        button.onclick = () => selectCategory(category, button);
+        $("filters").append(button);
+      }
+      selectCategory(null, $("filters").firstElementChild);
+    }
+
+    function displayProject(index) {
+      current = (index + visible.length) % visible.length;
+      const project = visible[current];
+
+      $("image-error").hidden = true;
+      $("full").hidden = false;
+      $("full").alt = project.title;
+      $("full").src = project.image;
+
+      $("project-title").textContent = project.title;
+      $("description").textContent = project.description;
+      $("description").hidden = !project.description;
+      $("meta").textContent = [
+        project.category,
+        project.tools && "ابزار: " + project.tools,
+        `${digits.format(current + 1)} از ${digits.format(visible.length)}`
+      ].filter(Boolean).join(" · ");
+
+      const message = `سلام، برای سفارش کاری مشابه «${project.title}» پیام می‌دهم.`;
+      $("order").href = "https://t.me/parham_j_sh?text=" + encodeURIComponent(message);
+
+      $("prev").disabled = visible.length < 2;
+      $("next").disabled = visible.length < 2;
+    }
+
+    $("full").onerror = () => {
+      $("full").hidden = true;
+      $("image-error").hidden = false;
+    };
+
+    $("prev").onclick = () => displayProject(current - 1);
+    $("next").onclick = () => displayProject(current + 1);
+    $("close").onclick = () => viewer.close();
+
+    viewer.onclose = () => {
+      document.body.classList.remove("locked");
+      touch = null;
+    };
+
+    viewer.onkeydown = event => {
+      if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+        event.preventDefault();
+        displayProject(current + (event.key === "ArrowLeft" ? 1 : -1));
+      }
+    };
+
+    $("stage").addEventListener("touchstart", event => {
+      touch = event.touches.length === 1
+        ? [event.touches[0].clientX, event.touches[0].clientY]
+        : null;
+    }, { passive: true });
+
+    $("stage").addEventListener("touchend", event => {
+      if (!touch) return;
+      const dx = event.changedTouches[0].clientX - touch[0];
+      const dy = event.changedTouches[0].clientY - touch[1];
+      touch = null;
+      if (Math.abs(dx) > 48 && Math.abs(dx) > 1.5 * Math.abs(dy)) {
+        displayProject(current + (dx < 0 ? 1 : -1));
+      }
+    }, { passive: true });
+
+    $("stage").ontouchcancel = () => { touch = null; };
+
+    function notify(message) {
+      clearTimeout(toastTimer);
+      $("toast").textContent = message;
+      toastTimer = setTimeout(() => { $("toast").textContent = ""; }, 2800);
+    }
+
+    $("copy").onclick = async () => {
+      try {
+        await navigator.clipboard.writeText($("email").textContent.trim());
+        notify("ایمیل کپی شد.");
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents($("email"));
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        notify("ایمیل انتخاب شد؛ آن را دستی کپی کن.");
+      }
+    };
+
+    buildFilters();
+  </script>
+</body>
+</html>
+ row">
     <span dir="ltr">No Art / Portfolio</span>
     <a href="#top">بازگشت به بالا ↑</a>
   </footer>
